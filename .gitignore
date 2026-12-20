@@ -1,0 +1,28 @@
+# dependencies
+node_modules/
+
+# production build
+dist/
+dist-ssr/
+
+# local env files
+.env
+.env.*
+!.env.example
+*.local
+
+# Vercel
+.vercel/
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# editor / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
